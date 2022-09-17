@@ -29,9 +29,12 @@ The Moscow metro is one of the most beautiful in the world. Every Muscovite know
 
 Their list includes:
 
-### Kyiv (Koltsevaya line). Its vaults are decorated with large mosaic inlays, and the spaces between the columns are decorated with frames that look exactly like wooden ones. Stucco molding skilfully imitating woodcarving stretches along the vault line.
-### Taganskaya (Koltsevaya line). Everything here is devoted to militaristic themes. The pylons are decorated with portraits of soldiers with badges. The predominant color scheme is blue-blue. The cladding of the lower tiers of the pylons is made of black marble, while the rest is made of white. Beautiful chandeliers complete the majestic appearance of the station.
-### Novoslobodskaya (Koltsevaya line). Here you can feel like in an ancient ancient temple. The luxury of the interior and the decor of brass and steel decorations are striking at first sight. The station is included in the World Heritage List. The colonnade is decorated with illuminated stained glass windows dedicated to the plant theme.
+### Kyiv (Koltsevaya line). 
+Its vaults are decorated with large mosaic inlays, and the spaces between the columns are decorated with frames that look exactly like wooden ones. Stucco molding skilfully imitating woodcarving stretches along the vault line.
+### Taganskaya (Koltsevaya line). 
+Everything here is devoted to militaristic themes. The pylons are decorated with portraits of soldiers with badges. The predominant color scheme is blue-blue. The cladding of the lower tiers of the pylons is made of black marble, while the rest is made of white. Beautiful chandeliers complete the majestic appearance of the station.
+### Novoslobodskaya (Koltsevaya line). 
+Here you can feel like in an ancient ancient temple. The luxury of the interior and the decor of brass and steel decorations are striking at first sight. The station is included in the World Heritage List. The colonnade is decorated with illuminated stained glass windows dedicated to the plant theme.
 Of course, this is only a part of the attractions that are worth showing to a foreigner. An excellent continuation of your acquaintance with the city will be trips on a boat along the Moscow River and walks along the lanes of the Arbat.
 ![kuda_skhodit_s_inostrantsem_v_moskve_1_IS](https://user-images.githubusercontent.com/112397473/190878088-6b03afbf-c853-4a5d-8fd2-3a4c3a4813c8.jpeg)
 
